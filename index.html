@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Gaming Community</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    background: radial-gradient(circle at top, #1a1a1a, #000);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+
+.card {
+    width: 340px;
+    background: #0b0b0b;
+    border-radius: 20px;
+    padding: 22px;
+    text-align: center;
+    box-shadow: 0 0 35px rgba(0,255,255,0.6);
+}
+
+.card h1 {
+    margin: 0;
+    font-size: 26px;
+    color: #00ffff;
+    text-shadow: 0 0 10px #00ffff;
+}
+
+.card p {
+    font-size: 14px;
+    margin: 10px 0 16px;
+    opacity: 0.85;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 14px;
+    margin-bottom: 18px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 32px;
+    background: linear-gradient(45deg, #25D366, #1db954);
+    color: #000;
+    font-weight: bold;
+    border-radius: 40px;
+    text-decoration: none;
+    box-shadow: 0 0 20px #25D366;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 40px #25D366;
+}
+
+.footer {
+    margin-top: 14px;
+    font-size: 12px;
+    opacity: 0.6;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>🎮 GAMING HUB</h1>
+    <p>Matches • Tournaments • Daily Rewards</p>
+
+    <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575" alt="Gaming Poster">
+
+    <div class="btn" onclick="openWhatsApp()">Join on WhatsApp</div>
+
+    <div class="footer">Click button to continue</div>
+</div>
+
+<script>
+function openWhatsApp() {
+    window.open(
+        "https://wa.me/916306934851?text=Hello%20I%20want%20to%20join%20your%20gaming%20community",
+        "_blank"
+    );
+}
+</script>
+
+</body>
+</html>
